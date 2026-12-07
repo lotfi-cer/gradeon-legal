@@ -54,7 +54,7 @@ footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--b
 </header>
 <nav class="langs"><a href="privacy_fr.html">Français</a><a href="privacy_en.html" aria-current="page">English</a></nav>
 <h1>Privacy Policy</h1>
-<p><strong>Last updated: 2 November 2026</strong></p>
+<p><strong>Last updated: 7 December 2026</strong></p>
 <h2>In short</h2>
 <p>Gradeon is an app for <strong>managing</strong> trading card collections. It is a tracking tool: you keep an inventory of your cards in it, much as you would keep a spreadsheet.</p>
 <p>That applies to trades too. Gradeon lets you <strong>compare your collection with another user's</strong> and <strong>update your inventory after a trade the two of you made yourselves</strong>. The app does not put users in contact, does not organise any trade and does not enable one to happen: it records the outcome, like a line you correct in a spreadsheet.</p>
@@ -62,7 +62,7 @@ footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--b
 <ul>
 <li>Gradeon contains <strong>no advertising and no advertising trackers</strong>. The app does measure how it is used — which screens are opened, which actions succeed — <strong>anonymously and with no link to your account</strong>: see “Usage measurement”.</li>
 <li>Your data is <strong>never sold or rented</strong> to anyone.</li>
-<li><strong>Photos of your cards are read on your phone.</strong> The text printed on the card is decoded locally — by Apple Vision on iPhone, by Google ML Kit on Android; the photo itself only leaves your device for your centering history ("My analyses"), as part of the contribution to improving recognition and, when a scan fails, for <strong>AI help</strong> — the card image is then sent to an external artificial-intelligence service, <strong>Anthropic</strong>, once you have agreed (see "Card photos").</li>
+<li><strong>Photos of your cards are read on your phone.</strong> The text printed on the card is decoded locally — by Apple Vision on iPhone, by Google ML Kit on Android; the photo itself only leaves your device for your centering history ("My analyses"), as part of the contribution to improving recognition and, when a scan fails or when you ask for it, for <strong>AI help</strong> — the card image is then sent to an external artificial-intelligence service, <strong>Anthropic</strong>, once you have agreed (see "Card photos").</li>
 <li>You can <strong>delete your account and all your data</strong> from within the app, without contacting us — or, if you no longer have the app, by writing to us (see "Your rights").</li>
 </ul>
 <h2>Who is responsible for your data</h2>
@@ -88,7 +88,7 @@ footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--b
 <h3>Card photos</h3>
 <p>This is the most important section of this policy, and it deserves to be precise.</p>
 <p><strong>Normal operation.</strong> When you scan a card, the photo is analysed <strong>on your phone</strong>: text recognition is performed by a component that runs on the device — <strong>Apple Vision</strong>, built into the system, on iPhone; <strong>Google ML Kit</strong> on Android, whose reading model is bundled with the app and works offline. Only the <strong>text that was read</strong> — card name, number, set code — is then sent to card catalogues in order to identify the card. In this normal operation, <strong>the photo does not leave your device</strong> to be recognised. The only exception is AI help, described just below.</p>
-<p><strong>AI help (when a scan fails).</strong> When the app finds a card in your photo but cannot identify it — or when you tap "Ask the AI" on the correction screen —, it may send the image of that card to an external artificial-intelligence service, <strong>Claude</strong>, made by <strong>Anthropic</strong>, to read its name and number:</p>
+<p><strong>AI help (when a scan fails, or when you ask).</strong> When the app finds a card in your photo but cannot identify it — or when you tap "Ask the AI" on the correction screen, or while identifying the card of a centering —, it may send the image of that card to an external artificial-intelligence service, <strong>Claude</strong>, made by <strong>Anthropic</strong>, to read its name and number:</p>
 <ul>
 <li><strong>what is sent</strong>: an image cropped to the card and straightened (about 733 × 1024 pixels), without the photo's metadata (date, location, device). It is not the whole photo; if the card was cropped badly, a little of its surroundings may however appear in it;</li>
 <li><strong>how</strong>: the image goes through our server (Supabase, Frankfurt), which forwards it to Anthropic. Anthropic receives <strong>neither your identity, nor your account, nor your collection</strong>, nor the address of your connection;</li>
@@ -147,13 +147,14 @@ footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--b
 <h2>Third-party providers and services</h2>
 <p>Gradeon relies on the following services. Each receives only what is stated.</p>
 <ul>
-<li><strong>Anthropic</strong> — AI help (Claude model), only when a scan fails and once you have agreed. Receives the cropped card image, without your identity, your account or your collection, and returns the text that was read. Processed in the United States (see "Hosting and transfers").</li>
+<li><strong>Anthropic</strong> — AI help (Claude model), only when a scan fails or when you ask for it, and once you have agreed. Receives the cropped card image, without your identity, your account or your collection, and returns the text that was read. Processed in the United States (see "Hosting and transfers").</li>
 <li><strong>Supabase</strong> — database and authentication hosting. Receives and retains all of your account, collection and trade data, your centering analyses and their photos, and your contribution images. Hosting region: European Union, Frankfurt (Germany).</li>
 <li><strong>Google</strong> and <strong>Apple</strong> — only if you choose to sign in through them. They authenticate you and pass us your email address.</li>
 <li><strong>Google (ML Kit)</strong> — on Android only, reading the text of cards on the phone. Google receives the technical data described under "Card photos", without the photo, without the text that was read and without your identity.</li>
 <li><strong>pokemontcg.io</strong> — Pokémon card catalogue and price data. Receives the text read from the card and the card identifiers being searched. Receives neither your identity nor your photos.</li>
 <li><strong>TCGdex</strong> — complementary catalogue, used to resolve card names in Japanese, Korean and Chinese. Receives the same elements and nothing more.</li>
 <li><strong>DotGG</strong> — One Piece Card Game catalogue and price data (Cardmarket and TCGplayer). Receives the identifier of the card whose price is requested. Receives neither your identity, nor your photos, nor the contents of your collection. One Piece card images are also served by this provider.</li>
+<li><strong>YGOPRODeck</strong> — Yu-Gi-Oh! card catalogue and price data (TCGplayer). Receives the printed code of the card whose price is requested. Receives neither your identity, nor your photos, nor the contents of your collection. Yu-Gi-Oh! card images are also served by this provider.</li>
 <li><strong>frankfurter.app</strong> — exchange rates published by the European Central Bank, to convert prices into your currency. Receives no personal data.</li>
 <li><strong>Sentry</strong> — crash reporting. Receives only what is described below, and nothing that could identify you. Hosting region: European Union (Frankfurt, Germany).</li>
 <li><strong>PostHog</strong> — usage measurement. Receives only the actions described in the “Usage measurement” section, without your identity or the contents of your collection. Hosting region: European Union (Frankfurt, Germany).</li>
